@@ -1,15 +1,10 @@
-# Setting values
-```cpp
-// This will add a key and value to the given section
-inireader.SetValue("beep", "boop", "ai"); // does the excact same as inireader.AddKv
-```
 # Adding values
 ```cpp
-// this will add a section named beep
-inireader.AddSection("beep"); // this is also automatically done when setting a value when the section doesn't exist
-
 // This will add a key and value to the given section
-inireader.AddKv("beep", "boop", "ai"); // does the excact same as inireader.SetValue
+inireader.AddKv("beep", "boop", "ai");
+
+// This will add a key and value to the default section
+inireader.AddKVDefault("oh", "yes");
 ```
 # Removing values
 ```cpp
@@ -17,5 +12,11 @@ inireader.AddKv("beep", "boop", "ai"); // does the excact same as inireader.SetV
 inireader.RemoveSection("beep");
 
 // This will remove the kv from the given section
-inireader.RemoveKv("beep", "boop");
+inireader.RemoveKV("beep", "boop");
+
+// This will remove the given key from the default section
+inireader.RemoveKVDefault("boop");
+
+// This will remove everything from the default section
+inireader.RemoveDefault()
 ```
