@@ -1,9 +1,8 @@
 Parsing a ini file is really easy
 ```cpp
-inireader.Parse("test.ini");
-if (!inireader.HasParseError()) {
-    // any code in here you want
-} else {
-    std::cout << "[ERROR] " << inireader.GetParseError() << "\n";
+try {
+  inireader.Parse("test.ini");
+} catch (std::runtime_error& e) {
+  std::cerr << "[ERROR] " << e.what() << std::endl;
 }
 ```
