@@ -1,8 +1,8 @@
 # Getting a value in the default section
 ```cpp
-std::string val = inireader.GetDefault("beep");
+auto val = inireader.GetRootSection()["foo"].as<std::string>();
 ```
 # Getting a value in a section
 ```cpp
-std::string val = inireader["beep"]["boop"]
+auto val = inireader["foo"]["bar"].as<std::uint32_t>();
 ```
