@@ -9,6 +9,14 @@ inireader["foo"].Add("foo", "bar");
 // These actions can also be chained
 inireader.AddSection("foo").Add("foo", "bar");
 ```
+# Setting values
+```cpp
+// Set root section value
+inireader.GetRootSection()["bar"] = 1234;
+
+// Set member section value
+inireader["foo"]["bar"] = 1234;
+```
 # Removing values
 ```cpp
 // This will remove the given section and all of It's data
